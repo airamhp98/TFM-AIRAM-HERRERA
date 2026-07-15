@@ -18,3 +18,7 @@ data/olid/
 data/processed/jigsaw_processed.csv
 data/processed/hatexplain_processed.csv
 data/processed/olid_processed.csv
+
+# Memoria del TFM: no se versiona en este repositorio
+*.tex
+*.pdf
