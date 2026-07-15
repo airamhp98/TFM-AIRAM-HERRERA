@@ -1,0 +1,20 @@
+# Herramientas locales / entorno
+.claude/
+tmp_timing_eval/
+tmp_val_eval/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Checkpoints de modelos entrenados (varios GB, no se versionan)
+models/
+
+# Datasets crudos de terceros (descargar desde la fuente original, ver README)
+data/jigsaw/
+data/hatexplain/
+data/olid/
+
+# Datasets preprocesados grandes (regenerables desde el cuaderno)
+data/processed/jigsaw_processed.csv
+data/processed/hatexplain_processed.csv
+data/processed/olid_processed.csv
